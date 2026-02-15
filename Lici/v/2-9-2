@@ -1,0 +1,98 @@
+
+
+
+[+] PRNG initialized to 0xF06791E9
+DP: 0, 18000
+LC: 90000000, 200000
+#Rounds: 9 rounds
+#Total Queries = (#Parallel threads) * (#Bunches per thread) * (#Queries per bunch) = 1 * 1 * 67108864 = 2^(26.000000)
+#Queries per thread = (#Bunches per thread) * (#Queries per bunch) = 1 * 67108864 = 2^(26.000000)
+PID: 0           Bunch Number: 0/1
+time on clock: 67.8438
+time on wall: 123.9846
+sum = 11082.000000
+2^(-12.564069)
+####################################
+#Rounds: 9 rounds
+#Total Queries = (#Parallel threads) * (#Bunches per thread) * (#Queries per bunch) = 1 * 1 * 67108864 = 2^(26.000000)
+#Queries per thread = (#Bunches per thread) * (#Queries per bunch) = 1 * 67108864 = 2^(26.000000)
+PID: 0           Bunch Number: 0/1
+time on clock: 70.0312
+time on wall: 130.0490
+sum = 7948.000000
+2^(-13.043624)
+####################################
+#Rounds: 9 rounds
+#Total Queries = (#Parallel threads) * (#Bunches per thread) * (#Queries per bunch) = 1 * 1 * 67108864 = 2^(26.000000)
+#Queries per thread = (#Bunches per thread) * (#Queries per bunch) = 1 * 67108864 = 2^(26.000000)
+const uint32_t key[] = {generate_random_32bit(32), generate_random_32bit(32), generate_random_32bit(32), generate_random_32bit(32)};PID: 0           Bunch Number: 0/1
+time on clock: 69.4688
+time on wall: 123.8023
+sum = 1506.000000
+2^(-15.443494)
+####################################
+#Rounds: 9 rounds
+#Total Queries = (#Parallel threads) * (#Bunches per thread) * (#Queries per bunch) = 1 * 1 * 67108864 = 2^(26.000000)
+#Queries per thread = (#Bunches per thread) * (#Queries per bunch) = 1 * 67108864 = 2^(26.000000)
+PID: 0           Bunch Number: 0/1
+time on clock: 70.0938
+time on wall: 123.7324
+sum = 128.000000
+2^(-19.000000)
+####################################
+#Rounds: 9 rounds
+#Total Queries = (#Parallel threads) * (#Bunches per thread) * (#Queries per bunch) = 1 * 1 * 67108864 = 2^(26.000000)
+#Queries per thread = (#Bunches per thread) * (#Queries per bunch) = 1 * 67108864 = 2^(26.000000)
+PID: 0           Bunch Number: 0/1
+time on clock: 69.6562
+time on wall: 123.4378
+sum = 5570.000000
+2^(-13.556538)
+####################################
+#Rounds: 9 rounds
+#Total Queries = (#Parallel threads) * (#Bunches per thread) * (#Queries per bunch) = 1 * 1 * 67108864 = 2^(26.000000)
+#Queries per thread = (#Bunches per thread) * (#Queries per bunch) = 1 * 67108864 = 2^(26.000000)
+PID: 0           Bunch Number: 0/1
+time on clock: 69.0625
+time on wall: 127.3783
+sum = 4690.000000
+2^(-13.804628)
+####################################
+#Rounds: 9 rounds
+#Total Queries = (#Parallel threads) * (#Bunches per thread) * (#Queries per bunch) = 1 * 1 * 67108864 = 2^(26.000000)
+#Queries per thread = (#Bunches per thread) * (#Queries per bunch) = 1 * 67108864 = 2^(26.000000)
+PID: 0           Bunch Number: 0/1
+time on clock: 66.9062
+time on wall: 132.4158
+sum = 2078.000000
+2^(-14.979020)
+####################################
+#Rounds: 9 rounds
+#Total Queries = (#Parallel threads) * (#Bunches per thread) * (#Queries per bunch) = 1 * 1 * 67108864 = 2^(26.000000)
+#Queries per thread = (#Bunches per thread) * (#Queries per bunch) = 1 * 67108864 = 2^(26.000000)
+PID: 0           Bunch Number: 0/1
+time on clock: 102.9531
+time on wall: 152.6455
+sum = 6472.000000
+2^(-13.340004)
+####################################
+#Rounds: 9 rounds
+#Total Queries = (#Parallel threads) * (#Bunches per thread) * (#Queries per bunch) = 1 * 1 * 67108864 = 2^(26.000000)
+#Queries per thread = (#Bunches per thread) * (#Queries per bunch) = 1 * 67108864 = 2^(26.000000)
+PID: 0           Bunch Number: 0/1
+time on clock: 135.6094
+time on wall: 167.1867
+sum = 16184.000000
+2^(-12.017719)
+####################################
+#Rounds: 9 rounds
+#Total Queries = (#Parallel threads) * (#Bunches per thread) * (#Queries per bunch) = 1 * 1 * 67108864 = 2^(26.000000)
+#Queries per thread = (#Bunches per thread) * (#Queries per bunch) = 1 * 67108864 = 2^(26.000000)
+PID: 0           Bunch Number: 0/1
+time on clock: 137.1250
+time on wall: 171.0392
+sum = 10856.000000
+2^(-12.593795)
+####################################
+
+Average probability = 2^(-13.3006)

@@ -1,0 +1,5 @@
+Initial seed 0x0FC38BD1
+DL distinguisher for 7 rounds of LELBC
+Average probability = 2^(-4.5219)
+Number of experiments thrown = 2^22
+Number of successes returned = 228212

@@ -1,0 +1,121 @@
+"D:\Program Files\conda\python.exe" D:\python_project\DL\Lici\attack.py
+OR Tools is available
+Searching a distinguisher for 11 rounds of LICI-64 ...
+Solver status: OPTIMAL_SOLUTION
+Time used to find a distinguisher: 176.47 seconds
+128
+Read LP format model from file Lici_nr_3.lp
+Reading time = 0.01 seconds
+: 1761 rows, 400 columns, 6888 nonzeros
+Set parameter TimeLimit to value 3600
+Set parameter PoolSearchMode to value 2
+Set parameter PoolSolutions to value 1
+
+
+Current weight: 6.0
+Number of trails: 1
+	Current Probability: 2^(-6.0)
+Time used = 0.0080 seconds
+
+Attack summary:
+Setting: RU: 3, RM: 6, RL: 2, RMU: 0, RML: 0
+Weight factors: WU: 4, WM: 1, WL: 2
+##################################################
+input diff.:
+const char *DP_STR = "1100000000000000000000000101000011011000000000000000000001100000";
+##################################################
+input diff. middle:
+const char *DP_STR = "0000110000000000000000000000000000000000000110000000000000000000";
+##################################################
+output mask middle:
+const char *LC_STR = "0000000000000000000000000000100100000010000000000000000000000000";
+##################################################
+output mask:
+const char *LC_STR = "1110001100100100000000000000100100010010110001100000100000000000";
+##################################################
+PU:  6
+CM:  21
+CL:  8
+Number of effective bit-positions in the middle: 21
+##################################################
+Upper trail:
+Round 00: 1100000000000000000000000101000011011000000000000000000001100000
+Round 01: 1100000000000000000000000000000011000000000000000000000000000000
+Round 02: 0000000000000000000000000000000000000001100000000000000000000000
+Round 03: 0000110000000000000000000000000000000000000110000000000000000000
+Round 04: 01**0000110000000000000000000000000000001**1**011000000000000000
+Round 05: *00000**1**011000000000000000***0000*******00**0**01100000000000
+Round 06: *********1**0**0110000000**************************1**0110000000
+Round 07: ****************1**01**********************************0**01****
+Round 08: ****************************************************************
+Round 09: ****************************************************************
+##################################################
+Lower trail:
+Round 00: *******************************************1000*****************
+Round 01: ********0000***************************000000001000*************
+Round 02: ****000000000000*******************00000000000000001000*********
+Round 03: 00000000000000000000************000000000000000000000001000****0
+Round 04: 000000000000000000000000****000000000000000000000000000000010000
+Round 05: 0000000000000000000000000000000000000000000000000000000000000001
+Round 06: 0000000000000000000000000000100100000010000000000000000000000000
+Round 07: 0001001000000000000000000000100000010000000001000000000000000000
+Round 08: 1110001100100100000000000000100100010010110001100000100000000000
+Time used to find a distinguisher: 176.47 seconds
+Solver status: OPTIMAL_SOLUTION
+#######################################################
+-Log2(PU)               = 	06
+-Log2(CM)              ~= 	21
+-Log2(CL)               = 	08
+Differential effect = 2^(-6.0)
+
+进程已结束，退出代码为 0
+[+] PRNG initialized to 0x4BDD299C
+DP: c000000, 180000
+LC: 9, 2000000
+#Rounds: 6 rounds
+#Total Queries = (#Parallel threads) * (#Bunches per thread) * (#Queries per bunch) = 1 * 1 * 1048576 = 2^(20.000000)
+#Queries per thread = (#Bunches per thread) * (#Queries per bunch) = 1 * 1048576 = 2^(20.000000)
+PID: 0           Bunch Number: 0/1
+time on clock: 0.6562
+time on wall: 1.0608
+sum = 39928.000000
+2^(-4.714887)
+####################################
+#Rounds: 6 rounds
+#Total Queries = (#Parallel threads) * (#Bunches per thread) * (#Queries per bunch) = 1 * 1 * 1048576 = 2^(20.000000)
+#Queries per thread = (#Bunches per thread) * (#Queries per bunch) = 1 * 1048576 = 2^(20.000000)
+PID: 0           Bunch Number: 0/1
+time on clock: 0.8594
+time on wall: 1.0578
+sum = 39506.000000
+2^(-4.730216)
+####################################
+#Rounds: 6 rounds
+#Total Queries = (#Parallel threads) * (#Bunches per thread) * (#Queries per bunch) = 1 * 1 * 1048576 = 2^(20.000000)
+#Queries per thread = (#Bunches per thread) * (#Queries per bunch) = 1 * 1048576 = 2^(20.000000)
+PID: 0           Bunch Number: 0/1
+time on clock: 0.7188
+time on wall: 1.0607
+sum = 40736.000000
+2^(-4.685983)
+####################################
+#Rounds: 6 rounds
+#Total Queries = (#Parallel threads) * (#Bunches per thread) * (#Queries per bunch) = 1 * 1 * 1048576 = 2^(20.000000)
+#Queries per thread = (#Bunches per thread) * (#Queries per bunch) = 1 * 1048576 = 2^(20.000000)
+PID: 0           Bunch Number: 0/1
+time on clock: 0.6406
+time on wall: 1.0551
+sum = 38972.000000
+2^(-4.749850)
+####################################
+#Rounds: 6 rounds
+#Total Queries = (#Parallel threads) * (#Bunches per thread) * (#Queries per bunch) = 1 * 1 * 1048576 = 2^(20.000000)
+#Queries per thread = (#Bunches per thread) * (#Queries per bunch) = 1 * 1048576 = 2^(20.000000)
+PID: 0           Bunch Number: 0/1
+time on clock: 0.5312
+time on wall: 1.0600
+sum = 41302.000000
+2^(-4.666076)
+####################################
+temp : 15.4724
+Average probability = 2^(-4.7091)

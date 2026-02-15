@@ -1,0 +1,38 @@
+#Rounds: 6 rounds
+#Total Queries = (#Parallel threads) * (#Bunches per thread) * (#Queries per bunch) = 1 * 1 * 1048576 = 2^(20.000000)
+#Queries per thread = (#Bunches per thread) * (#Queries per bunch) = 1 * 1048576 = 2^(20.000000)
+PID: 0           Bunch Number: 0/1
+time on clock: 0.6875
+time on wall: 1.5765
+sum = 71730.000000
+2^(-3.869711)
+####################################
+#Rounds: 6 rounds
+#Total Queries = (#Parallel threads) * (#Bunches per thread) * (#Queries per bunch) = 1 * 1 * 1048576 = 2^(20.000000)
+#Queries per thread = (#Bunches per thread) * (#Queries per bunch) = 1 * 1048576 = 2^(20.000000)
+PID: 0           Bunch Number: 0/1
+time on clock: 0.6875
+time on wall: 1.5595
+sum = 73882.000000
+2^(-3.827065)
+####################################
+#Rounds: 6 rounds
+#Total Queries = (#Parallel threads) * (#Bunches per thread) * (#Queries per bunch) = 1 * 1 * 1048576 = 2^(20.000000)
+#Queries per thread = (#Bunches per thread) * (#Queries per bunch) = 1 * 1048576 = 2^(20.000000)
+PID: 0           Bunch Number: 0/1
+time on clock: 0.7656
+time on wall: 1.5552
+sum = 73690.000000
+2^(-3.830819)
+####################################
+#Rounds: 6 rounds
+#Total Queries = (#Parallel threads) * (#Bunches per thread) * (#Queries per bunch) = 1 * 1 * 1048576 = 2^(20.000000)
+#Queries per thread = (#Bunches per thread) * (#Queries per bunch) = 1 * 1048576 = 2^(20.000000)
+PID: 0           Bunch Number: 0/1
+time on clock: 0.9375
+time on wall: 1.5639
+sum = 74522.000000
+2^(-3.814621)
+####################################
+temp : 15.4724
+Average probability = 2^(-3.8370)

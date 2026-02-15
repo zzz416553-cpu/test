@@ -1,0 +1,5 @@
+Initial seed 0xD1161FDA
+DL distinguisher for 12 rounds of LELBC
+Average probability = 2^(-11.2128)
+Number of experiments thrown = 2^24
+Number of successes returned = 8836

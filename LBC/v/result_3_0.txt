@@ -1,0 +1,5 @@
+Initial seed 0xE714785B
+DL distinguisher for 3 rounds of LELBC
+Average probability = 2^(--0.0000)
+Number of experiments thrown = 2^3
+Number of successes returned = 10

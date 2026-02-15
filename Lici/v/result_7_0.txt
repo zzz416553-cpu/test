@@ -1,0 +1,5 @@
+Initial seed 0xEF4AA00F
+DL distinguisher for 7 rounds of TWINE
+Average probability = 2^(-9.4938)
+Number of experiments thrown = 2^22
+Number of successes returned = 7272
